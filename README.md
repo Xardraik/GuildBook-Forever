@@ -1,8 +1,8 @@
 # GuildBook — Гильдейская Книга
 
-Русскоязычный гильдейский аддон для **WoW Forever**. Актуальная публичная сборка: **0.6.147-alpha**, предварительный релиз.
+Русскоязычный гильдейский аддон для **WoW Forever**. Актуальная публичная сборка: **0.6.149-alpha**, предварительный релиз.
 
-[Скачать ZIP](https://github.com/Xardraik/GuildBook-Forever/releases/download/v0.6.147-alpha/GuildBook-0.6.147-alpha-public.zip) · [Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v0.6.147-alpha) · [Сообщить об ошибке](https://github.com/Xardraik/GuildBook-Forever/issues)
+[Скачать ZIP](https://github.com/Xardraik/GuildBook-Forever/releases/download/v0.6.149-alpha/GuildBook-0.6.149-alpha-public.zip) · [Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v0.6.149-alpha) · [Сообщить об ошибке](https://github.com/Xardraik/GuildBook-Forever/issues)
 
 ## Возможности
 
@@ -18,7 +18,7 @@
 
 ## Установка
 
-1. Скачайте именно GuildBook-0.6.147-alpha-public.zip из Assets, а не Source code.
+1. Скачайте именно GuildBook-0.6.149-alpha-public.zip из Assets, а не Source code.
 2. Завершите раздачу добычи, выйдите из игры. Сохраните резервную копию папки аддона и относящихся к ней SavedVariables.
 3. Распакуйте папку GuildBook в World of Warcraft/_forever_/Interface/AddOns/. Не оставляйте одновременно старую копию EdinayaDobycha.
 4. Включите GuildBook в списке модификаций, войдите персонажем. Откройте значок у миникарты или /gb.
@@ -39,3 +39,5 @@
 ## Источники данных
 
 Data from Everloot (https://everloot.app), CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Отдельный наблюдаемый слой от 01.12.2026 отфильтрован до публичных подтверждённых записей; преобразован к числовым ID и счётчикам. Условия относятся к этому слою, а не ко всему коду. См. OBSERVED-DATA-LICENCE-RU.txt. Стартовые справочные записи имеют собственные указания происхождения; полный частный справочный экспорт не включён.
+
+Интеграция с Оружейной отсутствует: данные персонажей поступают только из доступных игровых источников и обмена аддоном.
