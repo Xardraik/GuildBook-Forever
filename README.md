@@ -1,8 +1,8 @@
 # GuildBook — Гильдейская Книга
 
-Русскоязычный гильдейский аддон для **WoW Forever**. Актуальная публичная сборка: **0.6.154-alpha**, предварительный релиз.
+Русскоязычный гильдейский аддон для **WoW Forever**. Актуальная публичная сборка: **0.6.155-alpha**, предварительный релиз.
 
-[Скачать ZIP](https://github.com/Xardraik/GuildBook-Forever/releases/download/v0.6.154-alpha/GuildBook-0.6.154-alpha-public.zip) · [Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v0.6.154-alpha) · [Сообщить об ошибке](https://github.com/Xardraik/GuildBook-Forever/issues)
+[Скачать ZIP](https://github.com/Xardraik/GuildBook-Forever/releases/download/v0.6.155-alpha/GuildBook-0.6.155-alpha-public.zip) · [Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v0.6.155-alpha) · [Сообщить об ошибке](https://github.com/Xardraik/GuildBook-Forever/issues)
 
 ## Возможности
 
@@ -18,7 +18,7 @@
 
 ## Установка
 
-1. Скачайте именно GuildBook-0.6.154-alpha-public.zip из Assets, а не Source code.
+1. Скачайте именно GuildBook-0.6.155-alpha-public.zip из Assets, а не Source code.
 2. Завершите раздачу добычи, выйдите из игры. Сохраните резервную копию папки аддона и относящихся к ней SavedVariables.
 3. Распакуйте папку GuildBook в World of Warcraft/_forever_/Interface/AddOns/. Не оставляйте одновременно старую копию EdinayaDobycha.
 4. Включите GuildBook в списке модификаций, войдите персонажем. Откройте значок у миникарты или /gb.
@@ -51,3 +51,5 @@ Data from Everloot (https://everloot.app), CC BY-SA 4.0: https://creativecommons
 0.6.153: независимые прямые сообщения об отдельных слотах экипировки, повтор изменённого слота, диагностика /gb gearcheck; увеличенный банк с вкладками снизу, выпадающие списки вместо циклических фильтров.
 
 0.6.154: графитовая тема и золотые акценты, обновлённая оболочка, группировка навигации с иконками, панели, таблицы и кнопки. Игровая логика и структура страниц сохранены.
+
+0.6.155: три счётчика повышений за 7 дней с переходами в журнал; настройки добычи в карточках с переключателями; банк с панелью выбранной ячейки и свежести; справочник открывает подробное руководство, команды и предметы доступны отдельно.
