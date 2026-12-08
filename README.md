@@ -1,9 +1,19 @@
 # GuildBook Forever — Гильдейская Книга
 
 Guild management and raid loot addon for WoW Forever 1.60.1 (Interface 16001).
-Актуальная публичная сборка: **1.0.4 RC10** (предварительная версия, build 20261208-RC10).
+Актуальная публичная сборка: **1.0.4 RC11** (предварительная версия, build 20261208-RC11).
 
-[Download ZIP / Скачать](https://github.com/Xardraik/GuildBook-Forever/releases/download/v1.0.4-rc10/GuildBookForever-1.0.4-rc10-public.zip) · [Release notes / Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v1.0.4-rc10) · [Issues / Ошибки](https://github.com/Xardraik/GuildBook-Forever/issues)
+[Download ZIP / Скачать](https://github.com/Xardraik/GuildBook-Forever/releases/download/v1.0.4-rc11/GuildBookForever-1.0.4-rc11-public.zip) · [Release notes / Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v1.0.4-rc11) · [Issues / Ошибки](https://github.com/Xardraik/GuildBook-Forever/issues)
+
+## 1.0.4 RC11 — UI hotfix
+- Fixed overlapping holiday appearance settings and loot controls. All four holiday modes and the direct toggle remain available.
+- 262 syntax/regression checks passed across both editions; additional holiday animation, mode and layout checks passed. In-game visual acceptance pending.
+- WoW Forever 1.60.1, Interface 16001, build 20261208-RC11.
+
+## Исправление интерфейса
+- Панель праздничного оформления перенесена в свободную правую нижнюю область настроек добычи. Сохранены все четыре режима и кнопка включения/выключения.
+- 262 проверки синтаксиса и регрессии пройдены, дополнительные проверки анимации, режимов и расположения элементов пройдены. Визуальная приёмка в игре ещё не проведена.
+- Публичная редакция. Не устанавливать поверх индивидуальной закрытой сборки владельца. Закройте игру и сохраните резервную копию аддона и SavedVariables.
 
 ## English — 1.0.4 RC10 (preview)
 - On-demand management report, raid attendance trends, synchronization coverage in member profiles and pinned notes.
