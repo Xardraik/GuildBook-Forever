@@ -1,14 +1,28 @@
 # GuildBook Forever — Гильдейская Книга
 
 Guild management and raid loot addon for WoW Forever 1.60.1 (Interface 16001).
-Актуальная публичная сборка: **1.0.4 RC11** (предварительная версия, build 20261208-RC11).
+Актуальная публичная сборка: **1.0.4 RC12** (предварительная версия, build 20261208-RC12).
 
-[Download ZIP / Скачать](https://github.com/Xardraik/GuildBook-Forever/releases/download/v1.0.4-rc11/GuildBookForever-1.0.4-rc11-public.zip) · [Release notes / Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v1.0.4-rc11) · [Issues / Ошибки](https://github.com/Xardraik/GuildBook-Forever/issues)
+[Download ZIP / Скачать](https://github.com/Xardraik/GuildBook-Forever/releases/download/v1.0.4-rc12/GuildBookForever-1.0.4-rc12-public.zip) · [Release notes / Изменения](https://github.com/Xardraik/GuildBook-Forever/releases/tag/v1.0.4-rc12) · [Issues / Ошибки](https://github.com/Xardraik/GuildBook-Forever/issues)
+
+## 1.0.4 RC12
+- Birthday day/month editor moved directly into the member profile. The separate birthday page is removed.
+- Time zone selector supports wheel scrolling, a vertical scrollbar and Russian city examples for all 11 Russian time zones.
+- Removed Home summary/notifications tabs, the global notifications button and the Membership, Attendance and Synchronization tabs in Guild Development. Existing data, personal sync history, raid journal attendance and trial reminders remain.
+- 262 syntax/regression checks passed across both editions. Targeted UI simulation checks passed; visual acceptance in the actual game remains pending.
+
+## Русский
+- День рождения редактируется прямо в профиле участника, между часовым поясом и заметками гильдии.
+- Часовые пояса: прокрутка мышью и полоса прокрутки, города для всех 11 зон России.
+- Убраны вкладки сводки и уведомлений, общая кнопка уведомлений, вкладки динамики состава, посещаемости и синхронизации в развитии гильдии. Накопленные данные не удаляются.
+- 262 проверки синтаксиса и регрессии пройдены, целевые проверки интерфейса в имитаторе пройдены; визуальная проверка в игре ещё не проведена.
+- WoW Forever 1.60.1, Interface 16001, build 20261208-RC12.
+- Только публичная редакция. Не устанавливать поверх индивидуальной закрытой сборки владельца.
 
 ## 1.0.4 RC11 — UI hotfix
 - Fixed overlapping holiday appearance settings and loot controls. All four holiday modes and the direct toggle remain available.
 - 262 syntax/regression checks passed across both editions; additional holiday animation, mode and layout checks passed. In-game visual acceptance pending.
-- WoW Forever 1.60.1, Interface 16001, build 20261208-RC11.
+- WoW Forever 1.60.1, Interface 16001, build 20261208-RC12.
 
 ## Исправление интерфейса
 - Панель праздничного оформления перенесена в свободную правую нижнюю область настроек добычи. Сохранены все четыре режима и кнопка включения/выключения.
